@@ -50,7 +50,7 @@ stock-predictor/
 └── README.md
 ```
 
-## Data Flow:
+## Data Flow
 ```
 1. User types "AAPL" → Frontend fetch() → Backend
 2. Backend checks PostgreSQL (simple SELECT query)
