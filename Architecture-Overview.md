@@ -1,4 +1,4 @@
-# TRUE MVP Architecture
+# MVP Architecture
 
 ## Frontend (Bare Minimum)
 - **React** + **TypeScript** + **Tailwind**
