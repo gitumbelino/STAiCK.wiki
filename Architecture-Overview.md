@@ -1,20 +1,23 @@
-# Architecture Overview
+# TRUE MVP Architecture
 
-## System Components
-1. **Frontend**: [React/Vue/Angular?]
-2. **Backend**: [Node.js/Python/etc?]
-3. **Database**: [PostgreSQL/MongoDB?]
-4. **AI Engine**: [TensorFlow/PyTorch?]
+## Frontend (Bare Minimum)
+- **React** + **TypeScript** + **Tailwind**
+- **Fetch API** - Built into browsers, no axios needed!
+- **recharts** - For the graph (lightest option)
+- **No state management library** - Just useState and props
 
-## Data Flow
-User searches company → Check database → If not exists, fetch from APIs → 
-Run prediction model → Display results + graph
+## Backend (Simplest That Works)
+- **Node.js** + **TypeScript** 
+- **Express** - You need this for routing
+- **node-postgres (pg)** - Direct PostgreSQL connection
+- **Built-in fetch** (Node 18+) - No axios needed!
+- **child_process** - To run Python scripts
 
-## Tech Stack
-- Frontend: 
-- Backend: 
-- Database: 
-- APIs: 
-- AI/ML: 
+## Database
+- **Supabase** - Handles PostgreSQL hosting
+- **4 simple tables** - Created manually via Supabase UI
 
-[Add a simple diagram later]
+## Python ML (Minimal)
+- **scikit-learn** + **pandas** + **numpy**
+- **yfinance** - Free stock data
+- **No Flask** - Just scripts that print JSON to stdout
